@@ -31,7 +31,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-O navegador abre automaticamente em **http://localhost:8501**
+O navegador abre automaticamente.
 
 ---
 
