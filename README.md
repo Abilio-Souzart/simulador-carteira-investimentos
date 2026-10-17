@@ -5,36 +5,6 @@ construída em Python/Streamlit, com o código organizado em módulos por respon
 
 ---
 
-## Como rodar (3 passos)
-
-### 1. Criar ambiente virtual e instalar dependências
-
-Abra o terminal na pasta do projeto:
-
-```bash
-# Criar ambiente virtual
-python -m venv .venv
-
-# Ativar (Windows)
-.venv\Scripts\activate
-
-# Ativar (Mac/Linux)
-source .venv/bin/activate
-
-# Instalar dependências
-pip install -r requirements.txt
-```
-
-### 2. Rodar a aplicação
-
-```bash
-streamlit run app.py
-```
-
-O navegador abre automaticamente.
-
----
-
 ## Estrutura do projeto
 
 ```
@@ -103,17 +73,7 @@ Início → Quiz (5 perguntas) → Perfil → Seleção de Ativos
 | `pandas` | Tabelas de projeção |
 
 A aplicação é **100% autossuficiente** — todos os dados, lógica e visual estão
-no próprio projeto. Não usa nenhuma API externa nem biblioteca de mercado
-financeiro.
-
----
-
-## Deploy no Streamlit Community Cloud
-
-1. Suba a pasta inteira (com a estrutura acima) para um repositório no GitHub.
-2. Em [share.streamlit.io](https://share.streamlit.io), aponte para o repositório
-   e informe `app.py` como arquivo principal.
-3. O `requirements.txt` na raiz é detectado automaticamente.
+no próprio projeto. Não usa nenhuma API externa.
 
 ---
 
